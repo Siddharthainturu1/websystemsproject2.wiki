@@ -1,4 +1,4 @@
-### **Project Documentation: Memory Lane - A Visual Journal**
+### **Memory Lane - A Visual Journal**
 
 ---
 
