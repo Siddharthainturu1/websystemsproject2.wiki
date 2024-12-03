@@ -46,4 +46,3 @@ https://github.com/Siddharthainturu1/websystemsproject2
 
 The **GitHub URL** you provide should link to the **repository** containing all the required files for your project. Make sure all your code, HTML files, images, media, and supporting files are pushed to this repository. This will ensure your project is fully accessible, and all necessary resources are included for evaluation.
 
-If you need help with the exact steps to add, commit, and push files, feel free to ask!
