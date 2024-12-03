@@ -1,4 +1,3 @@
-Here is a revised draft for the analytics section of the project:
 
 ---
 
