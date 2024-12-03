@@ -1,6 +1,3 @@
-Here's how you can structure your **Google Database** section in your GitHub Wiki:
-
----
 
 ## **Google Database Setup and Data Structure**
 
