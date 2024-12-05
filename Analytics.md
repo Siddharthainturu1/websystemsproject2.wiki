@@ -51,11 +51,6 @@ Future implementations could integrate additional data sources and enhance metri
 **Key Metrics:**  
 - **Google Analytics:** Session duration provides insights into user engagement depth.  
 
-![image](https://github.com/user-attachments/assets/685deaed-7a35-44c9-b205-130f4a41a8a1)
-
-![image](https://github.com/user-attachments/assets/14f6daee-3b91-4be2-8c36-4fe714ca2ab3)
-
-![image](https://github.com/user-attachments/assets/2f0b1b7b-32ed-4770-9246-48b8105cc3ba)
 
 ---
 
