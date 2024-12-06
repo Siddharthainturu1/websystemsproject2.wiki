@@ -5,6 +5,8 @@
 #### **URL of Deployed Application**:
 LifeLens: Memory Mosaic - Deployed Application : http://172.31.32.1:3000
 
+https://cvlifelens.uc.r.appspot.com
+
 I am Attaching the Few screenshots of the project 
 
 ![image](https://github.com/user-attachments/assets/e35361a4-a33f-4431-8e72-ce34871908e3)
