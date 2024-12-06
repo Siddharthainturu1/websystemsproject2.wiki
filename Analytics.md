@@ -53,7 +53,6 @@ Future implementations could integrate additional data sources and enhance metri
 
 ![1](https://github.com/user-attachments/assets/c5e5c6e9-e8ff-4d61-8135-a73c4806cd72)
 
-![2](https://github.com/user-attachments/assets/c522d3b1-9f95-4729-a6c1-1de544c16b48)
 
 
 ---
